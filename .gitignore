@@ -1,0 +1,20 @@
+node_modules/
+dist/
+dist-electron/
+release/
+artifacts/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+.vite/
+
+# Large third-party downloads (fetched by the install-*.bat scripts)
+ffmpeg/
+piper-voices/
+Kokoro-FastAPI/
+
+# Secrets
+.env
+.env.*
+!.env.example

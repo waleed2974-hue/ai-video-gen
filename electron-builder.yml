@@ -1,0 +1,35 @@
+appId: com.reelforge.ai
+productName: ReelForge AI
+copyright: Copyright © 2026 ReelForge AI
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - build/icon.png
+  - node_modules/zod/**/*
+  - package.json
+asar: true
+compression: normal
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  icon: build/icon.ico
+  artifactName: "${productName}-${version}-${arch}.${ext}"
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: ReelForge AI
+  uninstallDisplayName: ReelForge AI
+portable:
+  artifactName: "${productName}-${version}-portable.${ext}"
